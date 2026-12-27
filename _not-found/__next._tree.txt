@@ -1,4 +1,4 @@
-:HL["/discretika-math/_next/static/chunks/3lcsr23bhnk9y.css","style"]
+:HL["/discretika-math/_next/static/chunks/25_rn3b3xt6ca.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"HTKqbeb63etdjb1cigKec","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3hLWsRtZcZ1ZMO23Q_Yz6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
